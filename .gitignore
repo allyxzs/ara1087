@@ -1,0 +1,7 @@
+target/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+bin/.ara1087-bin
+.DS_Store

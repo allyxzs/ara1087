@@ -1,0 +1,18 @@
+[package]
+name = "ara1087"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1087 Public Lighting Atlas - local public lighting atlas, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1087"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1087"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
