@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Centro",
+    "poles": 1240,
+    "working": 1205,
+    "dark_spots": 14,
+    "km": 38.5
+  },
+  {
+    "name": "Jardim Aurora",
+    "poles": 860,
+    "working": 792,
+    "dark_spots": 31,
+    "km": 29.0
+  },
+  {
+    "name": "Vila Esperança",
+    "poles": 640,
+    "working": 521,
+    "dark_spots": 58,
+    "km": 24.5
+  },
+  {
+    "name": "Parque Industrial",
+    "poles": 980,
+    "working": 955,
+    "dark_spots": 9,
+    "km": 41.0
+  },
+  {
+    "name": "Alto da Serra",
+    "poles": 430,
+    "working": 388,
+    "dark_spots": 22,
+    "km": 19.5
+  },
+  {
+    "name": "Ribeirão",
+    "poles": 515,
+    "working": 402,
+    "dark_spots": 47,
+    "km": 22.0
+  }
+]
